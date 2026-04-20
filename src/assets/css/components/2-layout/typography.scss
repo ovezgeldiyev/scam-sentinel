@@ -1,0 +1,183 @@
+h1 {
+  font-weight: 500;
+  font-size: 40px;
+  line-height: 48px;
+  font-family: var(--exo-font);
+}
+
+h2 {
+  font-weight: 500;
+  font-size: 40px;
+  line-height: 48px;
+  font-family: var(--exo-font);
+}
+
+h3 {
+  font-weight: 500;
+  font-size: 32px;
+  line-height: 38px;
+  font-family: var(--exo-font);
+}
+
+h4 {
+  font-weight: 500;
+  font-size: 24px;
+  line-height: 29px;
+  font-family: var(--exo-font);
+}
+
+h5 {
+  font-weight: 500;
+  font-size: 18px;
+  line-height: 22px;
+  font-family: var(--exo-font);
+  &.big {
+    font-weight: 700;
+    font-size: 20px;
+    line-height: 24px;
+  }
+}
+
+h6 {
+  font-weight: 500;
+  font-size: 16px;
+  line-height: 19px;
+  font-family: var(--exo-font);
+  &.sup {
+    font-weight: 500;
+    font-size: 14px;
+    line-height: 17px;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+  }
+}
+p {
+  &.ex {
+    font-weight: 300;
+    font-size: 14px;
+    line-height: 17px;
+  }
+}
+.anchor {
+  position: relative;
+  top: -96px;
+}
+.button {
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+  cursor: pointer;
+  font-family: var(--exo-font);
+  transition: 0.3s ease;
+  &.primary {
+    font-weight: 500;
+    font-size: 14px;
+    line-height: 17px;
+    color: var(--black);
+    padding: 12px 34px;
+    background-color: var(--primary);
+    border-radius: 20px;
+    &:hover {
+      background-color: var(--white);
+      color: var(--main);
+    }
+  }
+}
+// 1450px
+@include xxxxlg-xxxxxlg {
+}
+// 1380px
+@include xxxlg-xxxxlg {
+  .auto__container {
+    max-width: 1250px;
+  }
+}
+// 1250px
+@include xlg-xxlg-extra {
+}
+// 1180px
+@include xlg-xxlg {
+  .auto__container {
+    padding: 0 30px;
+  }
+  h1,
+  h2 {
+    font-size: 35px;
+    line-height: 120%;
+  }
+  h3 {
+    font-size: 30px;
+    line-height: 120%;
+  }
+}
+// 1024px
+@include lg-xlg {
+  ::-webkit-scrollbar {
+    display: none;
+  }
+  .anchor {
+    top: -80px;
+  }
+}
+// 930px
+@include md-lg {
+  h1,
+  h2 {
+    font-size: 30px;
+  }
+  h3 {
+    font-size: 25px;
+  }
+  h4 {
+    font-size: 22px;
+  }
+  h5 {
+    font-size: 16px;
+    line-height: 20px;
+    &.big {
+      font-size: 18px;
+      line-height: 22px;
+    }
+  }
+  h6 {
+    font-size: 14px;
+    line-height: 17px;
+  }
+  body {
+    font-size: 14px;
+    line-height: 150%;
+  }
+  p {
+    &.ex {
+      line-height: 150%;
+    }
+  }
+}
+// 750px
+@include sm-md {
+  .auto__container {
+    padding: 0 20px;
+  }
+}
+// 650px
+@include sm-md-extra {
+}
+// 540px
+@include xsm-sm {
+  h1,
+  h2 {
+    font-size: 28px;
+  }
+  h3 {
+    font-size: 20px;
+  }
+  h4 {
+    font-size: 18px;
+  }
+}
+// 440px
+@include xxsm-xsm {
+}
+// 390px
+@include xxxsm-xxsm {
+}
